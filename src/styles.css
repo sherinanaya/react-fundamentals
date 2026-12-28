@@ -1,0 +1,298 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  color: #222;
+}
+
+.app {
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+h1 {
+  color: #244b85;
+}
+
+section {
+  background: white;
+  padding: 22px;
+  margin: 25px 0;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+h2 {
+  font-size: 19px;
+  color: #244b85;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+button {
+  padding: 9px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  background: #315da8;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #203f77;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+input,
+textarea {
+  padding: 10px;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  display: block;
+  margin: 10px 0;
+}
+
+.card-container,
+.student-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* TASK 1 - PERSONAL PROFILE CARDS */
+
+.profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 15px;
+}
+
+.profile-card {
+  flex: 1 1 220px;
+  max-width: 240px;
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+  position: relative;
+  padding-bottom: 15px;
+}
+
+/* Coloured top section */
+
+.profile-header {
+  height: 65px;
+  width: 100%;
+}
+
+/* Avatar circle */
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 5px solid white;
+  margin: -42px auto 0;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Avatar face */
+
+.avatar-head {
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  margin-top: 8px;
+}
+
+/* Avatar body */
+
+.avatar-body {
+  width: 48px;
+  height: 28px;
+  border-radius: 30px 30px 0 0;
+  background: rgba(255, 255, 255, 0.9);
+  margin-top: 4px;
+}
+
+/* Profile details */
+
+.profile-details {
+  padding: 5px 12px 0;
+}
+
+.profile-details h3 {
+  font-size: 17px;
+  margin: 10px 0 5px;
+  color: #222;
+}
+
+.profile-role {
+  font-size: 13px;
+  color: #2860a9;
+  margin: 5px 0 12px;
+}
+
+.profile-details hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 12px 5px;
+}
+
+.email-label {
+  font-size: 10px;
+  color: #888;
+}
+
+.profile-email {
+  font-size: 11px;
+  color: #333;
+  margin: 6px 0;
+  overflow-wrap: anywhere;
+}
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+  .profile-container {
+    gap: 20px;
+  }
+
+  .profile-card {
+    max-width: 100%;
+    flex-basis: 100%;
+  }
+}
+/* Task 2 - Product Cards */
+
+.products-container {
+  padding: 10px;
+}
+
+.products-container > p {
+  font-size: 13px;
+  color: #777;
+  margin-top: -10px;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.product-card {
+  flex: 1 1 180px;
+  max-width: 220px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+  border: 1px solid #eee;
+}
+
+.product-image {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  display: block;
+}
+
+.product-details {
+  padding: 12px;
+}
+
+.product-category {
+  display: inline-block;
+  background: #e2edff;
+  color: #2860a9;
+  font-size: 11px;
+  padding: 4px 9px;
+  border-radius: 15px;
+}
+
+.product-details h3 {
+  font-size: 15px;
+  margin: 12px 0;
+}
+
+.product-price {
+  font-size: 19px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.product-details button {
+  width: 100%;
+  margin: 5px 0;
+}
+
+.student-card {
+  background: #f4f6fa;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  flex: 1 1 180px;
+}
+
+.clock-card,
+.text-container,
+.password-container,
+.counter-container {
+  padding: 15px;
+}
+
+.preview-box {
+  padding: 15px;
+  background: #f1f2f5;
+  border-radius: 5px;
+  min-height: 50px;
+  overflow-wrap: anywhere;
+}
+
+.theme-demo {
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.theme-demo.light {
+  background: #eef1f7;
+  color: #222;
+}
+
+.theme-demo.dark {
+  background: #202b3c;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .app {
+    padding: 15px;
+  }
+
+  section {
+    padding: 15px;
+  }
+}
