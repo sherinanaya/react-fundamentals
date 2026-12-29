@@ -287,6 +287,89 @@ textarea {
   color: white;
 }
 
+
+.student-container {
+  padding: 15px;
+}
+
+.student-container > p {
+  color: #777;
+  font-size: 13px;
+}
+
+.student-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.student-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  border: 1px solid #eee;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+}
+
+.student-avatar {
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+  border-radius: 50%;
+  background: #625CEB;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.student-details h3 {
+  font-size: 14px;
+  margin: 0 0 7px;
+}
+
+.student-department {
+  font-size: 10px;
+  background: #e8edff;
+  color: #315da8;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.student-details p {
+  font-size: 11px;
+  color: #777;
+  margin: 9px 0 0;
+}
+
+.empty-message {
+  border: 2px dashed #ccc;
+  padding: 25px;
+  text-align: center;
+  margin-top: 15px;
+  color: #777;
+}
+
+.empty-message h3 {
+  color: #333;
+}
+
+@media (max-width: 700px) {
+  .student-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 450px) {
+  .student-list {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 600px) {
   .app {
     padding: 15px;

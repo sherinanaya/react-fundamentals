@@ -1,5 +1,4 @@
 // Reusable ProfileCard component using props
-
 function ProfileCard({ name, role, email, color }) {
   return (
     <div className="profile-card">

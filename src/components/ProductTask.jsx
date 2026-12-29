@@ -1,5 +1,3 @@
-// Reusable ProductCard component using props destructuring
-
 function ProductCard({ name, price, category, image }) {
   return (
     <div className="product-card">
